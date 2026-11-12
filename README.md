@@ -9,7 +9,7 @@ I'm an undergraduate student in Mechanical Engineering at Universiti Malaya, cur
 ## 🎓 Education & Training
 
 - **Bachelor of Mechanical Engineering (Hons)** at Universiti Malaya — *ongoing*
-- **CS50AI** (Harvard University Online) — *August 2026 - November 2026* - *ongoing*
+- **CS50AI** (Harvard University Online) —  *ongoing*
 
 ---
 
@@ -18,7 +18,7 @@ I'm an undergraduate student in Mechanical Engineering at Universiti Malaya, cur
 | Project | Role / Achievement | Tech Stack | Date |
 |---------|-------------------|------------|------|
 | **UM Swift** | 1st Place - The Engineering Festival (Access Track) | ESP32, BLE RSSI, Full-stack | Oct 2026 |
-| **Pick-and-Place Robot** | 5th Place - Robotics Engineering Community | C++, Hardware debouncing | Nov 2026 |
+
 
 ---
 
