@@ -8,7 +8,7 @@ I'm an undergraduate student in Mechanical Engineering at Universiti Malaya, cur
 
 ## 🎓 Education & Training
 
-- **Bachelor of Mechanical Engineering (Hons)** at Universiti Malaya — *ongoing*
+- **Bachelor of Mechanical Engineering** at Universiti Malaya — *ongoing*
 - **CS50AI** (Harvard University Online) —  *ongoing*
 
 ---
