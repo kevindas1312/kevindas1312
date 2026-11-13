@@ -18,6 +18,7 @@ I'm an undergraduate student in Mechanical Engineering at Universiti Malaya, cur
 | Project | Role / Achievement | Tech Stack | Date |
 |---------|-------------------|------------|------|
 | **UM Swift** | 1st Place - The Engineering Festival (Access Track) | ESP32, BLE RSSI, Full-stack | Oct 2026 |
+| **[Kevin's Timetable](https://kevindas1312.github.io/student-timetable/)** | Creator & Developer — Zero-Build Study Command Center | HTML5, Tailwind CSS, Vanilla JS | Nov 2026 |
 
 
 ---
